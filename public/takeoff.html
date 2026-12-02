@@ -1,0 +1,23 @@
+      for (const point of polyPts.slice(1)) {
+        ctx.lineTo(point.x, point.y);
+      }
+
+      if (polyPts.length >= 3) {
+        ctx.closePath();
+        ctx.fill();
+      }
+      ctx.stroke();
+
+      ctx.fillStyle = '#38bdf8';
+      for (const point of polyPts) {
+        ctx.beginPath();
+        ctx.arc(point.x, point.y, 6, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    }
+  }
+
+  draw();
+</script>
+</body>
+</html>
