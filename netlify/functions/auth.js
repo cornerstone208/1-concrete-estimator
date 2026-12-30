@@ -1,5 +1,5 @@
 const crypto=require('node:crypto');
-const {api,json,err,config,getIdentity,hash,sessionHeaders,clearHeaders,setCookies,checkOrigin,handleError}=require('./_shared');
+const {api,json,err,config,getIdentity,hash,sessionHeaders,clearHeaders,setCookies,checkOrigin,handleError}=require('./__shared');
 const bodyOf=e=>{try{return JSON.parse(e.body||'{}')}catch{throw Object.assign(Error('Invalid JSON'),{status:400})}};
 const emailOK=e=>typeof e==='string'&&e.length<255&&/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e);
 exports.handler=async(event)=>{
