@@ -1,5 +1,5 @@
 const fs=require('node:fs/promises');const path=require('node:path');
-const {getIdentity,handleError}=require('./_shared');
+const {getIdentity,handleError}=require('./__shared');
 const types={'.html':'text/html; charset=utf-8','.js':'application/javascript; charset=utf-8','.css':'text/css; charset=utf-8'};
 exports.handler=async(event)=>{
  if(event.httpMethod!=='GET')return {statusCode:405,body:'Method not allowed'};
